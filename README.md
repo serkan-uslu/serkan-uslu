@@ -18,4 +18,4 @@ I use AI to make characters, short videos and interactive stories. Each characte
 
 ---
 
-[Website](https://serkanuslu.com) · [About](https://serkanuslu.com/en/about) · [YouTube](https://www.youtube.com/@uslu-serkan) · [LinkedIn](https://www.linkedin.com/in/serkan-uslu/) · [Medium](https://medium.com/@serkan-uslu) · [Product Hunt](https://www.producthunt.com/@serkanuslu) · [Email](mailto:info@serkanuslu.com)
+[Website](https://serkanuslu.com) · [About](https://serkanuslu.com/en/about) · [LinkedIn](https://linkedin.com/in/serkan-uslu) · [X](https://x.com/serkanuslu_dev) · [YouTube](https://www.youtube.com/@serkanuslu_dev) · [Instagram](https://www.instagram.com/serkanuslu.dev/) · [Threads](https://www.threads.com/@serkanuslu.dev) · [Medium](https://medium.com/@serkan-uslu) · [Product Hunt](https://www.producthunt.com/@serkanuslu) · [Email](mailto:info@serkanuslu.com)
